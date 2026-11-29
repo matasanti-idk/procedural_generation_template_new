@@ -9,13 +9,5 @@ func _ready() -> void:
  
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	var direction := Vector2.ZERO
-	if Input.is_action_pressed("mv_right"):
-		direction.x += 1
-	if Input.is_action_pressed("mv_left"):
-		direction.x -= 1
-	if Input.is_action_pressed("mv_down"):
-		direction.y += 1
-	if Input.is_action_pressed("mv_up"):
-		direction.y -= 1
+	var direction = Input.get_vector("mv_left", "mv_right", "mv_up", "mv_down")
 	global_position += direction.normalized() * speed * delta

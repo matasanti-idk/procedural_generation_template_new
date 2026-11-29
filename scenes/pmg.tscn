@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bpev0urws8wtq"]
 
-[ext_resource type="Script" uid="uid://nbm61uno6dry" path="res://pmg.gd" id="1_cvnwp"]
-[ext_resource type="Script" uid="uid://b4p3451j0wxp3" path="res://camera_2d.gd" id="2_deafw"]
-[ext_resource type="Texture2D" uid="uid://diwx4n3tsoxv1" path="res://tiles/New Piskel (5).png" id="2_eltgs"]
+[ext_resource type="Script" uid="uid://nbm61uno6dry" path="res://scripts/important_scripts/normal_scripts/pmg.gd" id="1_gy0ds"]
+[ext_resource type="Script" uid="uid://b4p3451j0wxp3" path="res://scripts/important_scripts/QOF_scripts/camera_2d.gd" id="2_gy0ds"]
+[ext_resource type="Texture2D" uid="uid://diwx4n3tsoxv1" path="res://tiles/New Piskel (5).png" id="3_mly4p"]
 
 [sub_resource type="Gradient" id="Gradient_57qmd"]
 
@@ -32,7 +32,7 @@ fractal_octaves = 10
 noise = SubResource("FastNoiseLite_7numd")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mv3bp"]
-texture = ExtResource("2_eltgs")
+texture = ExtResource("3_mly4p")
 0:0/0 = 0
 1:0/0 = 0
 0:1/0 = 0
@@ -41,13 +41,13 @@ texture = ExtResource("2_eltgs")
 sources/0 = SubResource("TileSetAtlasSource_mv3bp")
 
 [node name="pmg" type="Node2D" unique_id=861026755]
-script = ExtResource("1_cvnwp")
+script = ExtResource("1_gy0ds")
 temp_noise_text = SubResource("NoiseTexture2D_g4v7s")
 elevation_noise_text = SubResource("NoiseTexture2D_d0u6y")
 height_noise_text = SubResource("NoiseTexture2D_3gngh")
 
 [node name="Cam_Movement" type="Camera2D" parent="." unique_id=565321820]
-script = ExtResource("2_deafw")
+script = ExtResource("2_gy0ds")
 metadata/_custom_type_script = "uid://b4p3451j0wxp3"
 
 [node name="layer_0" type="TileMapLayer" parent="." unique_id=764745762]

@@ -12,4 +12,4 @@ func _process(_delta: float) -> void:
 func commmands() -> void:
 	if Input.is_action_just_pressed("force_quit"):
 		get_tree().quit()
-		print_rich("[color=yellow]game was forcefully quited[/color]")
+		FileData.debugger_print("game was forcefully quited", "yellow")

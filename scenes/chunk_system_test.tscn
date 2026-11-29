@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dlkipvy41tc6s"]
+
+[ext_resource type="Script" uid="uid://buy3ygg1rdc3s" path="res://scripts/important_scripts/normal_scripts/chunk_system_test.gd" id="1_o25di"]
+[ext_resource type="Script" uid="uid://b4p3451j0wxp3" path="res://scripts/important_scripts/QOF_scripts/camera_2d.gd" id="2_javom"]
+[ext_resource type="PackedScene" uid="uid://bpev0urws8wtq" path="res://scenes/pmg.tscn" id="3_8ejaa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dkgr1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(320, 320)
+
+[node name="chunk_system test" type="Node2D" unique_id=929708399]
+script = ExtResource("1_o25di")
+
+[node name="Cam_Movement" type="Camera2D" parent="." unique_id=340227137]
+script = ExtResource("2_javom")
+metadata/_custom_type_script = "uid://b4p3451j0wxp3"
+
+[node name="Area2D2" type="Area2D" parent="Cam_Movement" unique_id=1091646128]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cam_Movement/Area2D2" unique_id=722050890]
+shape = SubResource("RectangleShape2D_dkgr1")
+debug_color = Color(0.643066, 0.44735438, 0.7182203, 0.41960785)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=978949142]
+
+[node name="CollisionShapechunk" type="CollisionShape2D" parent="Area2D" unique_id=252162809]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="cordinates" type="Label" parent="Area2D" unique_id=1628163565]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="pmg" parent="Area2D" unique_id=861026755 instance=ExtResource("3_8ejaa")]
+
+[node name="Panel" type="Panel" parent="." unique_id=1039949580]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HSlider" type="HSlider" parent="Panel" unique_id=329686964]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 16.0

@@ -13,7 +13,7 @@ config_version=5
 config/name="procedural_generation_template"
 run/main_scene="uid://b0j1ksflbn6p6"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://tiles/icon.svg"
 
 [autoload]
 
@@ -21,6 +21,8 @@ FileData="*uid://bx8dsaimljd6y"
 Globaldata="*uid://boye8kxoui4l5"
 GlobalIdLib="*uid://cf4pyodqr748d"
 CommandScripts="*uid://bgwrnorho6txl"
+GlobalSignals="*uid://dx4frtiuaa3ex"
+SceneLoader="*uid://lp7caiusygrd"
 
 [input]
 

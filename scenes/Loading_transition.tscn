@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://crf6g4stdu620"]
+
+[ext_resource type="Script" uid="uid://by2sekqirek8t" path="res://scripts/important_scripts/normal_scripts/loading_transition.gd" id="1_7qurw"]
+[ext_resource type="PackedScene" uid="uid://dfy38rfm3c681" path="res://scenes/world_loading_screen.tscn" id="2_vqjjh"]
+
+[sub_resource type="Animation" id="Animation_tccpd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ufogu"]
+resource_name = "transition_load"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ov5ks"]
+_data = {
+&"RESET": SubResource("Animation_tccpd"),
+&"transition_load": SubResource("Animation_ufogu")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=463851641]
+script = ExtResource("1_7qurw")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1106902938]
+libraries/ = SubResource("AnimationLibrary_ov5ks")
+autoplay = &"transition_load"
+
+[node name="Panel" type="Panel" parent="." unique_id=925055096]
+modulate = Color(1, 1, 1, 0)
+offset_right = 1212.0
+offset_bottom = 670.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+
+[node name="world_loading_screen" parent="." unique_id=2120823495 instance=ExtResource("2_vqjjh")]

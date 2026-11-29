@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dfy38rfm3c681"]
+
+[ext_resource type="Script" uid="uid://coqoufvvvhd36" path="res://scripts/important_scripts/normal_scripts/world_loading_screen.gd" id="1_oh20w"]
+
+[node name="world_loading_screen" type="Control" unique_id=2120823495]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oh20w")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1671448032]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 596.0
+offset_right = 1151.0
+offset_bottom = 648.0
+exp_edit = true
+
+[node name="Label" type="Label" parent="." unique_id=1035096441]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 456.0
+offset_right = 934.0
+offset_bottom = 572.0
+theme_override_font_sizes/font_size = 85
+text = "Loading world . . ."

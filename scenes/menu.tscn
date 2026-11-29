@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b0j1ksflbn6p6"]
 
-[ext_resource type="Script" uid="uid://bi4n5xa82np5r" path="res://menu.gd" id="1_lti8b"]
-[ext_resource type="Script" uid="uid://dg6sokpr4mxvx" path="res://Button_Animation.gd" id="2_ouk20"]
-[ext_resource type="Script" uid="uid://dp13lmcnxylcq" path="res://text_animation.gd" id="3_mae5d"]
+[ext_resource type="Script" uid="uid://bi4n5xa82np5r" path="res://scripts/important_scripts/normal_scripts/menu.gd" id="1_con2f"]
+[ext_resource type="Script" uid="uid://dg6sokpr4mxvx" path="res://scripts/important_scripts/QOF_scripts/Button_Animation.gd" id="2_con2f"]
+[ext_resource type="Script" uid="uid://dp13lmcnxylcq" path="res://scripts/important_scripts/QOF_scripts/text_animation.gd" id="3_mhnvy"]
 
 [node name="menu" type="Control" unique_id=1849517879]
 layout_mode = 3
@@ -11,7 +11,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_lti8b")
+script = ExtResource("1_con2f")
+game_scene = &"uid://dlkipvy41tc6s"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=462470916]
 layout_mode = 0
@@ -25,7 +26,7 @@ layout_mode = 2
 text = "make world"
 
 [node name="Button_Animation" type="Node" parent="VBoxContainer/make world" unique_id=637705815]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -36,7 +37,7 @@ layout_mode = 2
 text = "continue"
 
 [node name="Button_Animation" type="Node" parent="VBoxContainer/continue" unique_id=888780502]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -47,7 +48,7 @@ layout_mode = 2
 text = "force reset seed"
 
 [node name="Button_Animation" type="Node" parent="VBoxContainer/force reset seed" unique_id=87770733]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -58,7 +59,7 @@ layout_mode = 2
 text = "quit"
 
 [node name="Button_Animation" type="Node" parent="VBoxContainer/quit" unique_id=294898737]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -82,7 +83,7 @@ text = "notes
 "
 
 [node name="Button_Animation" type="Node" parent="note" unique_id=746149498]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -109,7 +110,7 @@ layout_mode = 2
 text = "NO"
 
 [node name="Button_Animation2" type="Node" parent="Panel/HBoxContainer/N_reset" unique_id=1982488020]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -120,7 +121,7 @@ layout_mode = 2
 text = "Yes"
 
 [node name="Button_Animation3" type="Node" parent="Panel/HBoxContainer/Y_reset" unique_id=1188262057]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
@@ -136,7 +137,7 @@ text = "Do you want to forcefully reset you seed data
 in your save file?"
 
 [node name="text_animation" type="Node" parent="Panel/Reset_label" unique_id=1966697985 node_paths=PackedStringArray("node_1")]
-script = ExtResource("3_mae5d")
+script = ExtResource("3_mhnvy")
 node_1 = NodePath("..")
 metadata/_custom_type_script = "uid://dp13lmcnxylcq"
 
@@ -160,7 +161,7 @@ data can't be retrieved and will have to force reset
 file losing all data stored."
 
 [node name="text_animation" type="Node" parent="warning panel/warning lable" unique_id=367984534 node_paths=PackedStringArray("node_1")]
-script = ExtResource("3_mae5d")
+script = ExtResource("3_mhnvy")
 node_1 = NodePath("..")
 metadata/_custom_type_script = "uid://dp13lmcnxylcq"
 
@@ -182,7 +183,7 @@ offset_bottom = 210.0
 text = "OK"
 
 [node name="Button_Animation" type="Node" parent="warning panel/Button" unique_id=1794169723]
-script = ExtResource("2_ouk20")
+script = ExtResource("2_con2f")
 hover_scale = Vector2(1.1, 1.1)
 time = 0.3
 transition_type = 3
